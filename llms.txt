@@ -1,0 +1,9 @@
+# ia-skills
+
+> Colección portable de skills y reglas para agentes de IA.
+
+## Documentación principal
+- [AGENTS.md](AGENTS.md): contrato operativo y estructura del catálogo.
+- [Documentacion/1_PROGRAMA.md](Documentacion/1_PROGRAMA.md): visión general del repositorio.
+- [Documentacion/adr/001-arquitectura.md](Documentacion/adr/001-arquitectura.md): decisión de formato portable.
+- [README.md](README.md): guía de instalación por herramienta.
