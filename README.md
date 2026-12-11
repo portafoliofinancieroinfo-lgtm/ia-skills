@@ -23,6 +23,6 @@ Reglas permanentes (`trigger: always_on`) que guían el comportamiento del agent
 > **Nota para la IA que descargue o instale este repositorio:**  
 > En este repo, cada skill está guardada directamente como `skills/<nombre>.md` (sin subcarpeta). Si el entorno del agente requiere el formato estándar de carpeta (`<nombre>/SKILL.md`), al copiarla debes ubicarla como `<ruta_skills>/<nombre>/SKILL.md` (por ejemplo, `skills/skill_map.md` → `.../skills/skill_map/SKILL.md`). Las reglas en `rules/<archivo>.md` se copian directo sin renombrar.
 
-- **Por proyecto:** copia `skills/<nombre>.md` como `.agents/skills/<nombre>/SKILL.md` (o `.claude/skills/<nombre>/SKILL.md`) y `rules/<archivo>.md` en `.agents/rules/` (o `.claude/rules/`).
+- **Por proyecto:** copia `skills/<nombre>.md` como `.agents/skills/<nombre>/SKILL.md` (o `.claude/skills/<nombre>/SKILL.md`) y `rules/<archivo>.md` como `.agents/rules/<archivo>.md` (o `.claude/rules/<archivo>.md`).
 - **Global en Antigravity / Gemini:** copia `skills/<nombre>.md` como `~/.gemini/config/skills/<nombre>/SKILL.md` y `rules/<archivo>.md` en `~/.gemini/config/rules/`.
 - **Global en Claude Code:** copia `skills/<nombre>.md` como `~/.claude/skills/<nombre>/SKILL.md` y `rules/<archivo>.md` en `~/.claude/rules/`.
